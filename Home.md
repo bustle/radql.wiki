@@ -1,5 +1,3 @@
-## Tutorial:
-
 1. [Getting Started](https://github.com/bustlelabs/radql/wiki/1.-Getting-Started)
 2. [Writing Our First API](https://github.com/bustlelabs/radql/wiki/2.-Writing-Our-First-API)
 3. [Personalizing Our API](https://github.com/bustlelabs/radql/wiki/3.-Personalizing-our-API)
