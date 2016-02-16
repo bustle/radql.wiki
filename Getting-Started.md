@@ -1,4 +1,4 @@
-A starter package is provided in the `/starter/` directory, to begin:
+A starter package is provided in the [`/starter/`](https://github.com/bustlelabs/radql/tree/master/starter) directory, to begin:
 
 ```bash
 git clone https://github.com/bustlelabs/radgraph
