@@ -8,7 +8,9 @@ npm install --save ioredis bluebird
 For each type, `TypeName`, we will have an index `TypeName:index` storing a sorted set of all object names
 
 The simplest way of implementing a data source is to write a service factory:
+
 ### `sources/redis/Service.js`
+
 ```js
 import Redis   from 'ioredis'
 import Promise from 'bluebird'
@@ -71,3 +73,58 @@ Person.create
     , counters: JSON.stringify([])
     } )
 ```
+
+Notice that our new service will return promises instead of immediate results:
+
+### `models/person/service.js`
+```js
+import Service from '../../sources/redis/Service'
+import Promise from 'bluebird'
+
+const Person = Service('Person')
+
+function serialize(attrs) {
+  return attrs &&
+    { name: attrs.name
+    , counters: JSON.stringify(attrs.counters || [])
+    }
+}
+
+function deserialize(attrs) {
+  return attrs &&
+    { name: attrs.name
+    , counters: JSON.parse(attrs.counters || "[]")
+    }
+}
+
+// Fields
+
+export function get(_ctx, args) {
+  return Person.get(args.name)
+    .then(deserialize)
+}
+
+export function all(_ctx, args) {
+  return Person.all()
+    .map(deserialize)
+}
+
+// Mutations
+
+export function create(args) {
+  return Person.create(serialize(args))
+    .then(deserialize)
+}
+
+export function addCounter(args) {
+  return Person.get(args.name)
+    .then(deserialize)
+    .then(person => {
+      person.counters.push(args.counterName)
+      return Person.update(serialize(person))
+        .return(person)
+    })
+}
+```
+
+The Counter can be implemented in a similar way.
