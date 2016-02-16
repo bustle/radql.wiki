@@ -4,3 +4,4 @@
 4. [Writing Our First Service](https://github.com/bustlelabs/radql/wiki/4.-Writing-our-first-Service)
 5. [Writing Our First Data Type](https://github.com/bustlelabs/radql/wiki/5.-Writing-Our-First-Data-Type)
 6. [The Service Registry](https://github.com/bustlelabs/radql/wiki/6.-The-Service-Registry)
+7. [Writing Our First Data Source](https://github.com/bustlelabs/radql/wiki/7.-Writing-Our-First-Data-Source)
