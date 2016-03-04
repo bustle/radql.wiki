@@ -1,23 +1,16 @@
-The best way to follow this tutorial is to try creating a `RadQL` server. However, working implementations are provided in each of the `doc/N` directories. Use the command
+# RadQL
 
-```bash
-npm run [ doc1 | doc2 | doc3 | ... ]
-```
-
-To run the corresponding demo described in the documentation. There will be slight differences in the code, however all of the same queries should work.
+*/ˈradək(ə)l/* is an opinionated, service-based infrastructure for writing GraphQL servers.
+RadQL comes with a set of decorators, a type registry, support for lazy evaluation, and a batching executor.
 
 ## Tutorial:
 
 1. [Getting Started](https://github.com/bustlelabs/radql/wiki/01.-Getting-Started)
 2. [APIs](https://github.com/bustlelabs/radql/wiki/02.-APIs)
-3. [Services](https://github.com/bustlelabs/radql/wiki/03.-Services)
+3. [API Contexts](https://github.com/bustlelabs/radql/wiki/03.-API-Contexts)
 4. [Data Types](https://github.com/bustlelabs/radql/wiki/04.-Data-Types)
-5. [Data Associations](https://github.com/bustlelabs/radql/wiki/05.-Data-Associations)
-6. [Service Registry](https://github.com/bustlelabs/radql/wiki/06.-Service-Registry)
-7. [Naive Persistence](https://github.com/bustlelabs/radql/wiki/07.-Naive-Persistence)
-8. [Data Sources](https://github.com/bustlelabs/radql/wiki/08.-Data-Sources)
+5. [Data Composition](https://github.com/bustlelabs/radql/wiki/05.-Data-Composition)
+6. [Static Methods](https://github.com/bustlelabs/radql/wiki/06.-Static-Methods)
+7. [Standalone Services](https://github.com/bustlelabs/radql/wiki/07.-Standalone-Services)
+8. [Batching Execution (Solving the N+1 SELECTs Problem)](https://github.com/bustlelabs/radql/wiki/08.-Batching-Execution)
 9. [Radredis](https://github.com/bustlelabs/radql/wiki/09.-Radredis)
-10. [Radredis Tricks](https://github.com/bustlelabs/radql/wiki/10.-Radredis-Tricks)
-11. [Radgraph](https://github.com/bustlelabs/radql/wiki/11.-Radgraph)
-12. [Radgraph Edges](https://github.com/bustlelabs/radql/wiki/12.-Radgraph-Edges)
-13. [Radgraph Decorators](https://github.com/bustlelabs/radql/wiki/13.-Radgraph-Decorators)
